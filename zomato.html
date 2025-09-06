@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>zomato</title>
+    <link rel="stylesheet" href="STYLES/zomato.css">
+    <script src="https://kit.fontawesome.com/9d6f088afd.js" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <div class="hamburger-menu">
+      <input type="checkbox">
+      <div class="menu-items">
+        <input type="checkbox" id="hamburger-menu-login">
+        <label for="hamburger-menu-login">
+          <p>Log In</p>
+        </label>
+        <label for="hamburger-menu-login" id="hamburger-login-overlay"></label>
+        <div class="hamburger-login-form">
+          <div class="hamburger-login-form-box1">
+            <h1>Login</h1>
+            <label for="hamburger-menu-login" class="close-login-button">
+              <i class="fa-solid fa-xmark fa-2xl"></i>
+            </label>
+          </div>
+          <div class="hamburger-login-form-box2">
+            <div class="hamburger-login-form-box2-left">
+              <img src="IMAGES/india.jpg" alt="">
+              <span>+91</span>
+              <i class="fa-solid fa-angle-down fa-lg"></i>
+            </div>
+            <div class="hamburger-login-form-box2-right">
+              <input type="text" placeholder="Phone"> 
+            </div>
+          </div>
+          <div class="hamburger-login-form-button1">
+            <a href="#">Send One Time Password</a>
+          </div>
+          <p>or</p>
+          <div class="hamburger-login-form-button2">
+              <a href="#" style="color: rgb(238, 72, 72);">
+                <i class="fa-solid fa-envelope fa-xl"></i>
+              </a>
+              <a href="#">Continue with Email</a>
+          </div>
+          <a href="#" class="hamburger-login-form-button3">
+            <img src="IMAGES/Google-Symbol.jpg" alt="">
+          </a>
+          <span>New to Zomato?</span>
+          <a href="#" class="hamburger-login-form-button4">Create account</a>
+        </div>
+
+        <input type="checkbox" id="hamburger-menu-signup">
+        <label for="hamburger-menu-signup">
+          <p>Sign Up</p>
+        </label>
+        <label for="hamburger-menu-signup" id="hamburger-signup-overlay"></label>
+        <div class="hamburger-signup-form">
+          <div class="hamburger-signup-form-box1">
+            <h1>Sign up</h1>
+            <label for="hamburger-menu-signup">
+              <i class="fa-solid fa-xmark fa-lg"></i>
+            </label>
+          </div>
+          <input type="text" name="" id="" class="hamburger-signup-input-box" placeholder="Full Name">
+          <input type="email" name="" id="" class="hamburger-signup-input-box" placeholder="Email">
+          <div class="hamburger-signup-form-checkbox">
+            <input type="checkbox">
+            <span> I agree to Zomato's Terms of Service, Privacy Policy and Content Policies</span>
+          </div>
+          <input type="button" value="Create Account" class="hamburger-signup-form-button1">
+          <p>or</p>
+          <div class="hamburger-signup-form-box3">
+            <a href="#">
+              <img src="IMAGES/Google-Symbol.jpg" alt="">
+            </a>
+            <span class="hamburger-signup-form-box3-content">
+              Sign up with Google
+            </span>
+          </div>
+          <span>Already have an account?</span>
+          <a href="#" class="hamburger-signup-form-button4">Log in</a>
+        </div>
+      </div>
+
+      <input type="text" placeholder="Search cuisines, restaurants">
+      <img src="IMAGES/zomato.png" alt="">
+      <div class="hamburger-lines">
+        <span class="line line1"></span>
+        <span class="line line2"></span>
+        <span class="line line3"></span>
+      </div>
+    </div>
+    <header>
+      <nav>
+        <div class="navbar-box container">
+          <div class="image-box">
+            <img src="IMAGES/zomato.png" alt="">
+          </div>
+          <div class="input-box">
+            <input type="search" placeholder=" Ywca, 1, Ashoka Rd, Hanu | Search for restaurant, Cuisine or a dish ">
+          </div>
+
+          <div class="logIn-box">
+            <input type="checkbox" name="" id="login-checkbox">
+            <label for="login-checkbox">
+              <span class="btn">
+                Log In
+              </span>
+            </label>
+            <label for="login-checkbox" id="overlay"></label>
+            <div class="login-form" id="login-page">
+              <div class="login-form-box1">
+                <h1>Login</h1>
+                <label for="login-checkbox" class="close-login-button">
+                  <i class="fa-solid fa-xmark fa-2xl"></i>
+                </label>
+              </div>
+              <div class="login-form-box2">
+                <div class="login-form-box2-left">
+                  <img src="IMAGES/india.jpg" alt="">
+                  <span>+91</span>
+                  <i class="fa-solid fa-angle-down"></i>
+                </div>
+                <div class="login-form-box2-right">
+                  <input type="text" placeholder="Phone"> 
+                </div>
+              </div>
+              <div class="login-form-button1">
+                <a href="#">Send One Time Password</a>
+              </div>
+              <p>or</p>
+              <div class="login-form-button2">
+                  <a href="#" style="color: rgb(238, 72, 72);">
+                    <i class="fa-solid fa-envelope fa-xl"></i>
+                  </a>
+                  <a href="#">Continue with Email</a>
+              </div>
+              <a href="#" class="login-form-button3">
+                <img src="IMAGES/Google-Symbol.jpg" alt="">
+              </a>
+              <span>New to Zomato?</span>
+                <a href="#" class="login-form-button4">Create account</a>
+            </div>
+          </div>
+
+
+          <div class="signUp-box">
+            <input type="checkbox" name="" id="signup-checkbox">
+            <label for="signup-checkbox">
+              <span class="btn">
+                Sign Up
+              </span>
+            </label>
+            <label for="signup-checkbox" id="overlay"></label>
+            <div class="signup-form" id="signup-page">
+              <div class="signup-form-box1">
+                <h1>Sign up</h1>
+                <label for="signup-checkbox">
+                  <i class="fa-solid fa-xmark fa-2xl"></i>
+                </label>
+              </div>
+              <input type="text" name="" id="" class="signup-input-box" placeholder="Full Name">
+              <input type="email" name="" id="" class="signup-input-box" placeholder="Email">
+              <div class="signup-form-checkbox">
+                <input type="checkbox">
+                <span> I agree to Zomato's Terms of Service, Privacy Policy and Content Policies</span>
+              </div>
+              <input type="button" value="Create Account" class="signup-form-button1">
+              <p>or</p>
+              <div class="signup-form-box3">
+                <a href="#">
+                  <img src="IMAGES/Google-Symbol.jpg" alt="">
+                </a>
+                <span class="signup-form-box3-content">
+                  Sign up with Google
+                </span>
+              </div>
+              <span>Already have an account?</span>
+              <a href="#" class="signup-form-button4">Log in</a>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="navigation-links container">
+          <a href="#" class="btn-primary">India /</a>
+          <a href="#" class="btn-primary">Home /</a>
+          <a href="#" class="btn-primary">Delhi NCR Restaurants</a>
+        </div>
+        <div class="navigation-type container">
+          <div class="menu-option">
+            <div class="outer">
+              <a href="#"><img src="IMAGES/dinner.png" alt="Dining Out" id="#"></a>
+            </div>
+            <a href="#" class="btn-primary">Dining Out</a>
+          </div>
+          <hr>
+          <div class="menu-option">
+            <div class="outer">
+              <a href="#"><img src="IMAGES/delivery.png" alt="Delivery" id="#"></a>
+            </div>
+            <a href="#" class="btn-primary">Delivery</a>
+          </div>
+          <div class="menu-option">
+            <div class="outer">
+              <a href="#"><img src="IMAGES/nightlife.png" alt="Dining Out" id="#"></a>
+            </div>
+            <a href="#" class="btn-primary">Nightlife</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section class="collection-section" style="background: #f8f7f7fb; margin-top: 2rem;">
+      <div class="collection-box container">
+        <h1 class="collection-heading">Collections</h1>
+        <div>
+          <div class="collection-text">
+            <h6 class="content-heading">Explore curated lists of restaurants, cafes, pubs and bar in Delhi NCR, based on trends</h6>
+            <a href="#" class="span-text">
+              <span>All Collections in Delhi NCR</span>
+              <i class="fa-solid fa-caret-right fa-sm"></i>
+            </a>
+          </div>
+          <div class="collection-image">
+            <div>
+              <div class="collection-restaurant-image">
+                <img src="IMAGES/restaurant1.jpg" alt="Restaurant 1">
+                <div class="collection-image-description">
+                  <p>
+                    Insta-Worthy Spots
+                  </p>
+                  <div>
+                    <span>33 Places</span>
+                    <span><i class="fa-solid fa-caret-right fa-sm"></i></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+             
+            <div>
+              <div class="collection-restaurant-image">
+                <img src="IMAGES/restaurant2.jpg" alt="Restaurant 2">
+                <div class="collection-image-description">
+                  <p>
+                    Top Trending Sports
+                  </p>
+                  <div>
+                    <span>29 Places</span>
+                    <span><i class="fa-solid fa-caret-right fa-sm"></i></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div class="collection-restaurant-image">
+                <img src="IMAGES/restaurant3.jpg" alt="Restaurant 3">
+                <div class="collection-image-description">
+                  <p>
+                    New In Town
+                  </p>
+                  <div>
+                    <span>65 Places</span>
+                    <span><i class="fa-solid fa-caret-right fa-sm"></i></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div class="collection-restaurant-image">
+                <img src="IMAGES/restaurant4.jpg" alt="Restaurant 4">
+                <div class="collection-image-description">
+                  <p>
+                    Omakase Bars
+                  </p>
+                  <div>
+                    <span>8 Places</span>
+                    <span><i class="fa-solid fa-caret-right fa-sm"></i></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="filter-option container">
+      <ul class="option-list">
+        <div class="option-box">
+          <div class="filter-option1">
+            <i class="fa-solid fa-sliders fa-lg"></i>
+            <li><a href="#" class="btn">Filter</a></li>
+          </div>
+        </div>
+        <div class="option-box">
+          <li><a href="#" class="btn">Offer</a></li>
+        </div>
+        <div class="option-box">
+          <li><a href="#" class="btn">Ratin 4.5+</a></li>
+        </div>
+        <div class="option-box">
+          <li><a href="#" class="btn">Outdoor Seating</a></li>
+        </div>
+        <div class="option-box">
+          <li><a href="#" class="btn">Serve Alcohol</a></li>
+        </div>
+        <div class="option-box">
+          <li><a href="#" class="btn">Open Now</a></li>
+        </div>
+      </ul>
+
+      <div class="discount-image">
+        <img src="IMAGES/discountImage.png" alt="Discount Image">
+      </div>
+    </section>
+
+    <section class="restaurant-grid-section">
+      <div class="restaurant-grid container">
+        <div class="restaurant">
+          <div class="restaurant-image">
+            <img src="IMAGES/menu1.png" alt="Restaurant 1">
+            <div class="discount-details">
+              <div>
+                <i class="fa-solid fa-percent"></i>
+              </div>
+              <div>
+                <h2>Flat 10&#37; OFF</h2>
+              </div>
+          </div>
+          </div>
+          
+          <div class="restaurant-details">
+            <div class="restaurant-name-rating">
+              <p class="restaurant-name">Drama</p>
+              <p class="restaurant-rating">4.3 &#9733;</p>
+            </div>
+            <div class="cousine-price">
+              <p class="cuisine">Modern Indian</p>
+              <p class="price">&#8377;3,000</p>
+            </div>
+            <div class="place-distance">
+              <p class="place">Connaught Place, New Delhi</p>
+              <p class="distance">1.2 KM</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="restaurant">
+          <div class="restaurant-image">
+            <img src="IMAGES/menu1.png" alt="Restaurant 1">
+            <div class="discount-details">
+              <div>
+                <i class="fa-solid fa-percent"></i>
+              </div>
+              <div>
+                <h2>Flat 10&#37; OFF</h2>
+              </div>
+          </div>
+          </div>
+          
+          <div class="restaurant-details">
+            <div class="restaurant-name-rating">
+              <p class="restaurant-name">Drama</p>
+              <p class="restaurant-rating">4.3 &#9733;</p>
+            </div>
+            <div class="cousine-price">
+              <p class="cuisine">Modern Indian</p>
+              <p class="price">&#8377;3,000</p>
+            </div>
+            <div class="place-distance">
+              <p class="place">Connaught Place, New Delhi</p>
+              <p class="distance">1.2 KM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="restaurant">
+          <div class="restaurant-image">
+            <img src="IMAGES/menu1.png" alt="Restaurant 1">
+            <div class="discount-details">
+              <div>
+                <i class="fa-solid fa-percent"></i>
+              </div>
+              <div>
+                <h2>Flat 10&#37; OFF</h2>
+              </div>
+          </div>
+          </div>
+          
+          <div class="restaurant-details">
+            <div class="restaurant-name-rating">
+              <p class="restaurant-name">Drama</p>
+              <p class="restaurant-rating">4.3 &#9733;</p>
+            </div>
+            <div class="cousine-price">
+              <p class="cuisine">Modern Indian</p>
+              <p class="price">&#8377;3,000</p>
+            </div>
+            <div class="place-distance">
+              <p class="place">Connaught Place, New Delhi</p>
+              <p class="distance">1.2 KM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="restaurant">
+          <div class="restaurant-image">
+            <img src="IMAGES/menu1.png" alt="Restaurant 1">
+            <div class="discount-details">
+              <div>
+                <i class="fa-solid fa-percent"></i>
+              </div>
+              <div>
+                <h2>Flat 10&#37; OFF</h2>
+              </div>
+          </div>
+          </div>
+          
+          <div class="restaurant-details">
+            <div class="restaurant-name-rating">
+              <p class="restaurant-name">Drama</p>
+              <p class="restaurant-rating">4.3 &#9733;</p>
+            </div>
+            <div class="cousine-price">
+              <p class="cuisine">Modern Indian</p>
+              <p class="price">&#8377;3,000</p>
+            </div>
+            <div class="place-distance">
+              <p class="place">Connaught Place, New Delhi</p>
+              <p class="distance">1.2 KM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="restaurant">
+          <div class="restaurant-image">
+            <img src="IMAGES/menu1.png" alt="Restaurant 1">
+            <div class="discount-details">
+              <div>
+                <i class="fa-solid fa-percent"></i>
+              </div>
+              <div>
+                <h2>Flat 10&#37; OFF</h2>
+              </div>
+          </div>
+          </div>
+          
+          <div class="restaurant-details">
+            <div class="restaurant-name-rating">
+              <p class="restaurant-name">Drama</p>
+              <p class="restaurant-rating">4.3 &#9733;</p>
+            </div>
+            <div class="cousine-price">
+              <p class="cuisine">Modern Indian</p>
+              <p class="price">&#8377;3,000</p>
+            </div>
+            <div class="place-distance">
+              <p class="place">Connaught Place, New Delhi</p>
+              <p class="distance">1.2 KM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="restaurant">
+          <div class="restaurant-image">
+            <img src="IMAGES/menu1.png" alt="Restaurant 1">
+            <div class="discount-details">
+              <div>
+                <i class="fa-solid fa-percent"></i>
+              </div>
+              <div>
+                <h2>Flat 10&#37; OFF</h2>
+              </div>
+          </div>
+          </div>
+          
+          <div class="restaurant-details">
+            <div class="restaurant-name-rating">
+              <p class="restaurant-name">Drama</p>
+              <p class="restaurant-rating">4.3 &#9733;</p>
+            </div>
+            <div class="cousine-price">
+              <p class="cuisine">Modern Indian</p>
+              <p class="price">&#8377;3,000</p>
+            </div>
+            <div class="place-distance">
+              <p class="place">Connaught Place, New Delhi</p>
+              <p class="distance">1.2 KM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="restaurant">
+          <div class="restaurant-image">
+            <img src="IMAGES/menu1.png" alt="Restaurant 1">
+            <div class="discount-details">
+              <div>
+                <i class="fa-solid fa-percent"></i>
+              </div>
+              <div>
+                <h2>Flat 10&#37; OFF</h2>
+              </div>
+          </div>
+          </div>
+          
+          <div class="restaurant-details">
+            <div class="restaurant-name-rating">
+              <p class="restaurant-name">Drama</p>
+              <p class="restaurant-rating">4.3 &#9733;</p>
+            </div>
+            <div class="cousine-price">
+              <p class="cuisine">Modern Indian</p>
+              <p class="price">&#8377;3,000</p>
+            </div>
+            <div class="place-distance">
+              <p class="place">Connaught Place, New Delhi</p>
+              <p class="distance">1.2 KM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="restaurant">
+          <div class="restaurant-image">
+            <img src="IMAGES/menu1.png" alt="Restaurant 1">
+            <div class="discount-details">
+              <div>
+                <i class="fa-solid fa-percent"></i>
+              </div>
+              <div>
+                <h2>Flat 10&#37; OFF</h2>
+              </div>
+          </div>
+          </div>
+          
+          <div class="restaurant-details">
+            <div class="restaurant-name-rating">
+              <p class="restaurant-name">Drama</p>
+              <p class="restaurant-rating">4.3 &#9733;</p>
+            </div>
+            <div class="cousine-price">
+              <p class="cuisine">Modern Indian</p>
+              <p class="price">&#8377;3,000</p>
+            </div>
+            <div class="place-distance">
+              <p class="place">Connaught Place, New Delhi</p>
+              <p class="distance">1.2 KM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="restaurant">
+          <div class="restaurant-image">
+            <img src="IMAGES/menu1.png" alt="Restaurant 1">
+            <div class="discount-details">
+              <div>
+                <i class="fa-solid fa-percent"></i>
+              </div>
+              <div>
+                <h2>Flat 10&#37; OFF</h2>
+              </div>
+          </div>
+          </div>
+          
+          <div class="restaurant-details">
+            <div class="restaurant-name-rating">
+              <p class="restaurant-name">Drama</p>
+              <p class="restaurant-rating">4.3 &#9733;</p>
+            </div>
+            <div class="cousine-price">
+              <p class="cuisine">Modern Indian</p>
+              <p class="price">&#8377;3,000</p>
+            </div>
+            <div class="place-distance">
+              <p class="place">Connaught Place, New Delhi</p>
+              <p class="distance">1.2 KM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="restaurant">
+          <div class="restaurant-image">
+            <img src="IMAGES/menu1.png" alt="Restaurant 1">
+            <div class="discount-details">
+              <div>
+                <i class="fa-solid fa-percent"></i>
+              </div>
+              <div>
+                <h2>Flat 10&#37; OFF</h2>
+              </div>
+          </div>
+          </div>
+          
+          <div class="restaurant-details">
+            <div class="restaurant-name-rating">
+              <p class="restaurant-name">Drama</p>
+              <p class="restaurant-rating">4.3 &#9733;</p>
+            </div>
+            <div class="cousine-price">
+              <p class="cuisine">Modern Indian</p>
+              <p class="price">&#8377;3,000</p>
+            </div>
+            <div class="place-distance">
+              <p class="place">Connaught Place, New Delhi</p>
+              <p class="distance">1.2 KM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="restaurant">
+          <div class="restaurant-image">
+            <img src="IMAGES/menu1.png" alt="Restaurant 1">
+            <div class="discount-details">
+              <div>
+                <i class="fa-solid fa-percent"></i>
+              </div>
+              <div>
+                <h2>Flat 10&#37; OFF</h2>
+              </div>
+          </div>
+          </div>
+          
+          <div class="restaurant-details">
+            <div class="restaurant-name-rating">
+              <p class="restaurant-name">Drama</p>
+              <p class="restaurant-rating">4.3 &#9733;</p>
+            </div>
+            <div class="cousine-price">
+              <p class="cuisine">Modern Indian</p>
+              <p class="price">&#8377;3,000</p>
+            </div>
+            <div class="place-distance">
+              <p class="place">Connaught Place, New Delhi</p>
+              <p class="distance">1.2 KM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="restaurant">
+          <div class="restaurant-image">
+            <img src="IMAGES/menu1.png" alt="Restaurant 1">
+            <div class="discount-details">
+              <div>
+                <i class="fa-solid fa-percent"></i>
+              </div>
+              <div>
+                <h2>Flat 10&#37; OFF</h2>
+              </div>
+          </div>
+          </div>
+          
+          <div class="restaurant-details">
+            <div class="restaurant-name-rating">
+              <p class="restaurant-name">Drama</p>
+              <p class="restaurant-rating">4.3 &#9733;</p>
+            </div>
+            <div class="cousine-price">
+              <p class="cuisine">Modern Indian</p>
+              <p class="price">&#8377;3,000</p>
+            </div>
+            <div class="place-distance">
+              <p class="place">Connaught Place, New Delhi</p>
+              <p class="distance">1.2 KM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="restaurant">
+          <div class="restaurant-image">
+            <img src="IMAGES/menu1.png" alt="Restaurant 1">
+            <div class="discount-details">
+              <div>
+                <i class="fa-solid fa-percent"></i>
+              </div>
+              <div>
+                <h2>Flat 10&#37; OFF</h2>
+              </div>
+          </div>
+          </div>
+          
+          <div class="restaurant-details">
+            <div class="restaurant-name-rating">
+              <p class="restaurant-name">Drama</p>
+              <p class="restaurant-rating">4.3 &#9733;</p>
+            </div>
+            <div class="cousine-price">
+              <p class="cuisine">Modern Indian</p>
+              <p class="price">&#8377;3,000</p>
+            </div>
+            <div class="place-distance">
+              <p class="place">Connaught Place, New Delhi</p>
+              <p class="distance">1.2 KM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="restaurant">
+          <div class="restaurant-image">
+            <img src="IMAGES/menu1.png" alt="Restaurant 1">
+            <div class="discount-details">
+              <div>
+                <i class="fa-solid fa-percent"></i>
+              </div>
+              <div>
+                <h2>Flat 10&#37; OFF</h2>
+              </div>
+          </div>
+          </div>
+          
+          <div class="restaurant-details">
+            <div class="restaurant-name-rating">
+              <p class="restaurant-name">Drama</p>
+              <p class="restaurant-rating">4.3 &#9733;</p>
+            </div>
+            <div class="cousine-price">
+              <p class="cuisine">Modern Indian</p>
+              <p class="price">&#8377;3,000</p>
+            </div>
+            <div class="place-distance">
+              <p class="place">Connaught Place, New Delhi</p>
+              <p class="distance">1.2 KM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="restaurant">
+          <div class="restaurant-image">
+            <img src="IMAGES/menu1.png" alt="Restaurant 1">
+            <div class="discount-details">
+              <div>
+                <i class="fa-solid fa-percent"></i>
+              </div>
+              <div>
+                <h2>Flat 10&#37; OFF</h2>
+              </div>
+          </div>
+          </div>
+          
+          <div class="restaurant-details">
+            <div class="restaurant-name-rating">
+              <p class="restaurant-name">Drama</p>
+              <p class="restaurant-rating">4.3 &#9733;</p>
+            </div>
+            <div class="cousine-price">
+              <p class="cuisine">Modern Indian</p>
+              <p class="price">&#8377;3,000</p>
+            </div>
+            <div class="place-distance">
+              <p class="place">Connaught Place, New Delhi</p>
+              <p class="distance">1.2 KM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="restaurant">
+          <div class="restaurant-image">
+            <img src="IMAGES/menu1.png" alt="Restaurant 1">
+            <div class="discount-details">
+              <div>
+                <i class="fa-solid fa-percent"></i>
+              </div>
+              <div>
+                <h2>Flat 10&#37; OFF</h2>
+              </div>
+          </div>
+          </div>
+          
+          <div class="restaurant-details">
+            <div class="restaurant-name-rating">
+              <p class="restaurant-name">Drama</p>
+              <p class="restaurant-rating">4.3 &#9733;</p>
+            </div>
+            <div class="cousine-price">
+              <p class="cuisine">Modern Indian</p>
+              <p class="price">&#8377;3,000</p>
+            </div>
+            <div class="place-distance">
+              <p class="place">Connaught Place, New Delhi</p>
+              <p class="distance">1.2 KM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="restaurant">
+          <div class="restaurant-image">
+            <img src="IMAGES/menu1.png" alt="Restaurant 1">
+            <div class="discount-details">
+              <div>
+                <i class="fa-solid fa-percent"></i>
+              </div>
+              <div>
+                <h2>Flat 10&#37; OFF</h2>
+              </div>
+          </div>
+          </div>
+          
+          <div class="restaurant-details">
+            <div class="restaurant-name-rating">
+              <p class="restaurant-name">Drama</p>
+              <p class="restaurant-rating">4.3 &#9733;</p>
+            </div>
+            <div class="cousine-price">
+              <p class="cuisine">Modern Indian</p>
+              <p class="price">&#8377;3,000</p>
+            </div>
+            <div class="place-distance">
+              <p class="place">Connaught Place, New Delhi</p>
+              <p class="distance">1.2 KM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="restaurant">
+          <div class="restaurant-image">
+            <img src="IMAGES/menu1.png" alt="Restaurant 1">
+            <div class="discount-details">
+              <div>
+                <i class="fa-solid fa-percent"></i>
+              </div>
+              <div>
+                <h2>Flat 10&#37; OFF</h2>
+              </div>
+          </div>
+          </div>
+          
+          <div class="restaurant-details">
+            <div class="restaurant-name-rating">
+              <p class="restaurant-name">Drama</p>
+              <p class="restaurant-rating">4.3 &#9733;</p>
+            </div>
+            <div class="cousine-price">
+              <p class="cuisine">Modern Indian</p>
+              <p class="price">&#8377;3,000</p>
+            </div>
+            <div class="place-distance">
+              <p class="place">Connaught Place, New Delhi</p>
+              <p class="distance">1.2 KM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="explore-box" style="background: #f8f7f7fb;">
+      <div class=" explore-grid container">
+        <h1>Explore options near me</h1>
+        <div class="popular popular-cuisines">
+          <div class="explore-name-icon">
+            <h3 class="explore-menu">Popular cuisines near me</h3>
+            <i class="fa-solid fa-angle-down fa-xl"></i>
+          </div>
+          <div class="links">
+            <ul>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="popular popular-cuisines">
+          <div class="explore-name-icon">
+            <h3 class="explore-menu">Popular restuarants types near me</h3>
+            <i class="fa-solid fa-angle-down fa-xl"></i>
+          </div>
+          <div class="links">
+            <ul>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="popular popular-cuisines">
+          <div class="explore-name-icon">
+            <h3 class="explore-menu">Explore Dinig Cities at Zomato</h3>
+            <i class="fa-solid fa-angle-down fa-xl"></i>
+          </div>
+          <div class="links">
+            <ul>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="popular popular-cuisines">
+          <div class="explore-name-icon">
+            <h3 class="explore-menu">Restaurants in Popular Locations</h3>
+            <i class="fa-solid fa-angle-down fa-xl"></i>
+          </div>
+          <div class="links">
+            <ul>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+              <li><a href="#">Bakery near me &#183; &nbsp;</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-box1 container">
+        <div class="footer-box1-left">
+          <img src="IMAGES/zomato.png" alt="">
+        </div>
+        <div class="footer-box1-right">
+          <div class="right-box1">
+            <div>
+              <a href="#"><img src="IMAGES/india.jpg" alt=""></a>
+            </div>
+            <div>
+              <h3>INDIA</h3>
+            </div>
+            <div>
+              <i class="fa-solid fa-angle-down fa-xl"></i>
+            </div>
+          </div>
+          <div class="right-box2">
+            <div>
+              <a href="#"><img src="IMAGES/globe.jpg" alt=""></a>
+            </div>
+            <div>
+              <h3>ENGLISH</h3>
+            </div>
+            <div>
+              <i class="fa-solid fa-angle-down fa-xl"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-box2 container">
+        <div class="child child-1">
+          <h3 class="heading-links">ABOUT ZOMATO</h3>
+          <ul>
+            <li><a href="#" class="btn-primary">who we are</a></li>
+            <li><a href="#" class="btn-primary">blog</a></li>
+            <li><a href="#" class="btn-primary">work with us</a></li>
+            <li><a href="#" class="btn-primary">investor relations</a></li>
+            <li><a href="#" class="btn-primary">report fraud</a></li>
+            <li><a href="#" class="btn-primary">press kit</a></li>
+            <li><a href="#" class="btn-primary">contact us</a></li>
+          </ul>
+        </div>
+        <div class="child child-2">
+          <h3 class="heading-links">ZOMAVERSE</h3>
+          <ul>
+            <li><a href="#" class="btn-primary">zomato</a></li>
+            <li><a href="#" class="btn-primary">blinkit</a></li>
+            <li><a href="#" class="btn-primary">district</a></li>
+            <li><a href="#" class="btn-primary">feeding india</a></li>
+            <li><a href="#" class="btn-primary">hyperpure</a></li>
+            <li><a href="#" class="btn-primary">zomato live</a></li>
+            <li><a href="#" class="btn-primary">zomaland</a></li>
+            <li><a href="#" class="btn-primary">weather union</a></li>
+          </ul>
+        </div>
+        <div class="child child-3">
+          <h3 class="heading-links">FOR RESTAURANTS</h3>
+          <ul>
+            <li><a href="#" class="btn-primary">partner with us</a></li>
+            <li><a href="#" class="btn-primary">apps for you</a></li>
+          </ul>
+        </div>
+        <div class="child child-4">
+          <h3 class="heading-links">LEARN MORE</h3>
+          <ul>
+            <li><a href="#" class="btn-primary">privacy</a></li>
+            <li><a href="#" class="btn-primary">securtiy</a></li>
+            <li><a href="#" class="btn-primary">terms</a></li>
+          </ul>
+        </div> 
+      </div>
+
+      <div class="iphone-playstore container">
+          <div class="iphone-store">
+            <a href="#"><img src="IMAGES/iphoneStore.jpg" alt="iphone store"></a>
+          </div>
+          <div class="play-store">
+            <a href="#">
+              <img src="IMAGES/playstore.jpg" alt="play store">
+            </a>
+          </div>
+        </div>
+
+        <div class="social-links-collection container">
+          <h3>SOCIAL LINKS</h3>
+          <div class="social-links">
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          </div>
+        </div>
+        
+         
+      <hr class="container footer-bottom-line">
+      <p class="container heading footer-box3">
+        By continuing past this page, you agree to our Terms of Services, Cookies Policy, Privacy Policy and Content Policies. All trademarks are properties of their respective owners. 2008-20025 &copy; Zomato <sup>TM</sup> Ltd. All rights reserved.
+      </p>
+    </footer>
+
+    <!-- <div class="logIn-box">
+      <input type="checkbox" name="" id="login-checkbox-hamburger">
+      <label for="login-checkbox-hamburger">
+        <span class="btn-primary">
+          Log In
+        </span>
+      </label>
+      <label for="login-checkbox-hamburger" id="overlay"></label>
+      <div class="login-form" id="login-page-hamburger">
+        <div class="login-form-box1">
+          <h1>Login</h1>
+          <label for="login-checkbox-hamburger" class="close-login-button">
+            <i class="fa-solid fa-xmark fa-2xl"></i>
+          </label>
+        </div>
+        <div class="login-form-box2">
+          <div class="login-form-box2-left">
+            <img src="./IMAGES/india.jpg" alt="">
+            <span>+91</span>
+            <i class="fa-solid fa-angle-down fa-xl"></i>
+          </div>
+          <div class="login-form-box2-right">
+            <input type="text" placeholder="Phone"> 
+          </div>
+        </div>
+        <div class="login-form-button1">
+          <a href="#">Send One Time Password</a>
+        </div>
+        <p>or</p>
+        <div class="login-form-button2">
+            <a href="#" style="color: rgb(238, 72, 72);">
+              <i class="fa-solid fa-envelope fa-xl"></i>
+            </a>
+            <a href="#">Continue with Email</a>
+        </div>
+        <a href="#" class="login-form-button3">
+          <img src="./IMAGES/Google-Symbol.jpg" alt="">
+        </a>
+        <span>New to Zomato?</span>
+          <a href="#" class="login-form-button4">Create account</a>
+      </div>
+    </div>
+
+    <div class="signUp-box">
+      <input type="checkbox" name="" id="signup-checkbox-hamburger">
+      <label for="signup-checkbox-hamburger">
+        <span class="btn-primary">
+          Sign Up
+        </span>
+      </label>
+      <label for="signup-checkbox-hamburger" id="overlay"></label>
+       -->
+
+
+
+  </body>
+</html>
